@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#2a1450">
+  <title>Match3 Battle</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 상단 정보 바 -->
+    <header class="topbar">
+      <div class="wave-badge" id="waveText">웨이브 1/3</div>
+    </header>
+
+    <!-- 상단: 몬스터 + 체력바 -->
+    <section class="battle" id="battle">
+      <div class="monsters" id="monsters"></div>
+    </section>
+
+    <!-- 중앙: 3매치 보드 -->
+    <section class="board-area">
+      <div class="board" id="board"></div>
+      <div class="combo" id="combo"></div>
+      <div class="banner" id="banner"></div>
+    </section>
+
+    <!-- 하단: 캐릭터 5명 -->
+    <section class="party" id="party"></section>
+
+    <!-- 결과 오버레이 -->
+    <div class="overlay hidden" id="overlay">
+      <div class="panel">
+        <h2 id="ovTitle"></h2>
+        <p id="ovMsg"></p>
+        <button id="ovBtn" type="button">다시 하기</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
